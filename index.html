@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice & Hearth | Restaurant & Food Ordering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <p>Free delivery on orders above ₹499 • Open daily 11:00 AM – 11:00 PM</p>
+            <span>Noida • Sector 62</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand">
+                <span class="brand-badge">SH</span>
+                <div class="brand-text">
+                    <span class="brand-name">Spice & Hearth</span>
+                    <span class="brand-tagline">Kitchen & Grill</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#combos" class="nav-link">Combos</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#menu" class="cart-pill" aria-label="Order Cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-label">Order</span>
+                    <span class="cart-count">3</span>
+                </a>
+                <a href="#combos" class="btn btn-primary">Book Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-kicker">Freshly Cooked • Delivered Hot</span>
+                <h1 class="hero-title">Wood-Fired Flavours & Comfort Classics</h1>
+                <p class="hero-subtitle">
+                    Handcrafted biryanis, charcoal grills, artisanal pizzas, and house-made desserts prepared fresh to order with local ingredients.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#menu" class="btn btn-primary btn-lg">Explore Menu</a>
+                    <a href="#combos" class="btn btn-outline btn-lg">View Combos</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>4.8 ★</strong>
+                        <span>2,400+ Ratings</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>25–35 min</strong>
+                        <span>Avg. Delivery</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <strong>100% Fresh</strong>
+                        <span>Zero Pre-Mixes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-showcase">
+                <div class="featured-dish-card">
+                    <div class="dish-visual visual-biryani">
+                        <span class="dish-tag bestseller">Bestseller</span>
+                        <span class="dish-emoji" aria-hidden="true">🍛</span>
+                    </div>
+                    <div class="featured-dish-info">
+                        <div class="featured-top">
+                            <h2>Smoked Dum Biryani Feast</h2>
+                            <span class="dish-price">₹349</span>
+                        </div>
+                        <p>Long-grain basmati, slow-cooked spices, burhani raita, and mirchi ka salan.</p>
+                        <a href="#menu" class="btn btn-dark btn-sm">Add to Order</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section with Pure CSS Category Tabs -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-kicker">Our Kitchen</span>
+                <h2 class="section-title">Popular Menu</h2>
+                <p class="section-desc">Pick your favourites and get doorstep delivery or dine-in at our lounge.</p>
+            </div>
+
+            <!-- Radio inputs for CSS tab filtering -->
+            <input type="radio" name="menu-filter" id="filter-all" class="filter-radio" checked>
+            <input type="radio" name="menu-filter" id="filter-mains" class="filter-radio">
+            <input type="radio" name="menu-filter" id="filter-grills" class="filter-radio">
+            <input type="radio" name="menu-filter" id="filter-desserts" class="filter-radio">
+
+            <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+                <label for="filter-all" class="filter-tab">All Dishes</label>
+                <label for="filter-mains" class="filter-tab">Mains & Bowls</label>
+                <label for="filter-grills" class="filter-tab">Grills & Pizzas</label>
+                <label for="filter-desserts" class="filter-tab">Desserts & Drinks</label>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <article class="menu-card item-mains">
+                    <div class="card-media media-one">
+                        <span class="diet-badge veg" title="Vegetarian">Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍲</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Paneer Tikka Masala</h3>
+                            <span class="card-price">₹289</span>
+                        </div>
+                        <p class="card-desc">Char-grilled cottage cheese cubes simmered in rich tomato-cashew gravy.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">20 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="menu-card item-grills">
+                    <div class="card-media media-two">
+                        <span class="diet-badge non-veg" title="Non-Vegetarian">Non-Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍗</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Charcoal Tandoori Platter</h3>
+                            <span class="card-price">₹459</span>
+                        </div>
+                        <p class="card-desc">Assorted smoky tikka cuts served with mint chutney and pickled onions.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">25 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="menu-card item-grills">
+                    <div class="card-media media-three">
+                        <span class="diet-badge veg" title="Vegetarian">Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍕</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Artisanal Truffle Pizza</h3>
+                            <span class="card-price">₹399</span>
+                        </div>
+                        <p class="card-desc">Crisp sourdough crust topped with roasted mushrooms, mozzarella, and basil.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">22 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 4 -->
+                <article class="menu-card item-mains">
+                    <div class="card-media media-four">
+                        <span class="diet-badge non-veg" title="Non-Vegetarian">Non-Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍛</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Hyderabadi Dum Biryani</h3>
+                            <span class="card-price">₹349</span>
+                        </div>
+                        <p class="card-desc">Aromatic saffron rice layered with spiced tender meat and caramelized onions.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">30 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 5 -->
+                <article class="menu-card item-desserts">
+                    <div class="card-media media-five">
+                        <span class="diet-badge veg" title="Vegetarian">Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍮</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Saffron Rasmalai Tres Leches</h3>
+                            <span class="card-price">₹199</span>
+                        </div>
+                        <p class="card-desc">Soft sponge cake soaked in cardamom-saffron milk with pistachio crunch.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">10 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 6 -->
+                <article class="menu-card item-desserts">
+                    <div class="card-media media-six">
+                        <span class="diet-badge veg" title="Vegetarian">Veg</span>
+                        <span class="card-emoji" aria-hidden="true">🍹</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Spiced Mango Cooler</h3>
+                            <span class="card-price">₹149</span>
+                        </div>
+                        <p class="card-desc">Chilled Alphonso mango pulp blended with mint, lime, and roasted cumin.</p>
+                        <div class="card-footer">
+                            <span class="prep-time">8 mins</span>
+                            <button type="button" class="btn btn-sm btn-primary">Add +</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Combo Offer Banner -->
+    <section class="combo-section" id="combos">
+        <div class="container">
+            <div class="combo-banner">
+                <div class="combo-text">
+                    <span class="combo-badge">Weekend Family Box</span>
+                    <h2>Dine Together & Save 20%</h2>
+                    <p>Includes 2 Mains, 4 Artisan Breads, 1 Starter, 2 Desserts, and 2 Chilled Beverages.</p>
+                </div>
+                <div class="combo-action">
+                    <div class="combo-price-box">
+                        <span class="old-price">₹1,249</span>
+                        <span class="new-price">₹999</span>
+                    </div>
+                    <a href="#menu" class="btn btn-accent btn-lg">Order Family Box</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-kicker">Guest Love</span>
+                <h2 class="section-title">What Diners Say</h2>
+            </div>
+
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <p class="review-quote">“The biryani arrived piping hot and full of flavour. Easily our go-to weekend order.”</p>
+                    <div class="reviewer">
+                        <strong>Rohan Verma</strong>
+                        <span>Verified Diner • ★ 5.0</span>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <p class="review-quote">“Loved the sourdough pizza crust and the saffron dessert. Packaging was neat and spill-proof.”</p>
+                    <div class="reviewer">
+                        <strong>Ananya Nair</strong>
+                        <span>Verified Diner • ★ 4.9</span>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <p class="review-quote">“Great portion sizes for family meals and quick service even during Friday dinner rush.”</p>
+                    <div class="reviewer">
+                        <strong>Vikramjeet Singh</strong>
+                        <span>Verified Diner • ★ 4.8</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="brand">
+                    <span class="brand-badge">SH</span>
+                    <div class="brand-text">
+                        <span class="brand-name">Spice & Hearth</span>
+                        <span class="brand-tagline">Kitchen & Grill</span>
+                    </div>
+                </a>
+                <p class="footer-copy">Crafted fresh every day for food lovers who value warmth, flavour, and speed.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#combos">Combos</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Visit & Order</h3>
+                <p>Plot 14, Sector 62, Noida, UP</p>
+                <p>Phone: +91 98100 00000</p>
+                <p>Email: hello@spiceandhearth.in</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 Spice & Hearth. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
